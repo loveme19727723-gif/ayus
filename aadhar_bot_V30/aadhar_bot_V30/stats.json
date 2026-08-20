@@ -1,0 +1,63 @@
+{
+  "total_views": 3,
+  "today_date": "2026-07-13",
+  "today_views": 3,
+  "success_count": 2,
+  "fail_count": 0,
+  "mode": "free",
+  "default_credits": 1,
+  "users": [
+    {
+      "chat_id": 5311573752,
+      "first_name": "AKKI (Offline)",
+      "username": "CAS_AKKI",
+      "joined": "2026-07-13 17:05:38",
+      "credits": 10000000000000000000
+    },
+    {
+      "chat_id": 7807515642,
+      "first_name": "Semsepiol",
+      "username": "Samuraiwooo",
+      "joined": "2026-07-13 17:24:12",
+      "credits": 1
+    },
+    {
+      "chat_id": 8906759166,
+      "first_name": "Au",
+      "username": "N/A",
+      "joined": "2026-07-13 17:58:38",
+      "credits": 1
+    }
+  ],
+  "cracked_history": [
+    {
+      "timestamp": "2026-07-13 17:16:38",
+      "chat_id": 5311573752,
+      "username": "CAS_AKKI",
+      "first_name": "AKKI (Offline)",
+      "name": "Vishnu Banjara",
+      "mobile": "9098246395",
+      "uid": "2248 9171 4510",
+      "password": "VISH2005",
+      "eid": "2721278761063420240315112449"
+    },
+    {
+      "timestamp": "2026-07-13 17:47:32",
+      "chat_id": 7807515642,
+      "username": "Samuraiwooo",
+      "first_name": "Semsepiol",
+      "name": "Md Nesar Khan",
+      "mobile": "9709014673",
+      "uid": "9421 9645 9461",
+      "password": "MDNE1998",
+      "eid": "2719821140462720251206153249"
+    }
+  ],
+  "today_users": [
+    5311573752,
+    7807515642,
+    8906759166
+  ],
+  "cooldown_seconds": 60,
+  "max_concurrent_tasks": 15
+}
